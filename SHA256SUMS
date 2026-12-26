@@ -1,0 +1,8 @@
+d1c4b045e0173ef98f9bd7ba43529c8c415c1617b98929631f79d8a9459da8ce  ./README.md
+fd18d889840db3df980a72afeeadcf8bce0d392e5d6a4d869fce3cc23af192b0  ./SUBMISSION.md
+2b24c1fe7339d582c6d5e38a2d2bc5c839734c051da7c7a2a76bf2980b219a9a  ./code/compute_b.c
+b6e5409d3c9f1ed84a4032bdd8fd8f5fdeea6c58df76dd7ae793e99b89ad2dd8  ./code/verify_b.py
+7412a7647d0bb09c4e1c7a0416d9706264e371e1a4beccd84d40fdcd5d5979a2  ./data/b_table.csv
+9ea41f76bc3d98b8bd4e8faf3c0d0ff55f7c6b84d3c8e5d7d7ec70ca4174c165  ./logs/clean_copy.log
+ad188bd2af8319e100e4c4a046eb85ddaf14f90ef7f28084fb6c2e1930cfef75  ./logs/verify_b.log
+f7a925e217b88b945bcebab7dc4b6412e4af488f8d042c1359553821e71828df  ./run.sh

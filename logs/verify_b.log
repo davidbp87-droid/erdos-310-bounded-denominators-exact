@@ -1,0 +1,45 @@
+brute N=1 alpha=1/2: B=1 match=True
+brute N=1 alpha=1/3: B=1 match=True
+brute N=1 alpha=1/4: B=1 match=True
+brute N=2 alpha=1/2: B=2 match=True
+brute N=2 alpha=1/3: B=2 match=True
+brute N=2 alpha=1/4: B=2 match=True
+brute N=3 alpha=1/2: B=2 match=True
+brute N=3 alpha=1/3: B=3 match=True
+brute N=3 alpha=1/4: B=3 match=True
+brute N=4 alpha=1/2: B=3 match=True
+brute N=4 alpha=1/3: B=3 match=True
+brute N=4 alpha=1/4: B=4 match=True
+brute N=5 alpha=1/2: B=3 match=True
+brute N=5 alpha=1/3: B=4 match=True
+brute N=5 alpha=1/4: B=4 match=True
+brute N=6 alpha=1/2: B=4 match=True
+brute N=6 alpha=1/3: B=5 match=True
+brute N=6 alpha=1/4: B=5 match=True
+brute N=7 alpha=1/2: B=4 match=True
+brute N=7 alpha=1/3: B=5 match=True
+brute N=7 alpha=1/4: B=6 match=True
+brute N=8 alpha=1/2: B=5 match=True
+brute N=8 alpha=1/3: B=6 match=True
+brute N=8 alpha=1/4: B=7 match=True
+brute N=9 alpha=1/2: B=5 match=True
+brute N=9 alpha=1/3: B=7 match=True
+brute N=9 alpha=1/4: B=7 match=True
+brute N=10 alpha=1/2: B=6 match=True
+brute N=10 alpha=1/3: B=7 match=True
+brute N=10 alpha=1/4: B=8 match=True
+brute N=11 alpha=1/2: B=6 match=True
+brute N=11 alpha=1/3: B=8 match=True
+brute N=11 alpha=1/4: B=9 match=True
+brute N=12 alpha=1/2: B=7 match=True
+brute N=12 alpha=1/3: B=9 match=True
+brute N=12 alpha=1/4: B=10 match=True
+brute N=13 alpha=1/2: B=7 match=True
+brute N=13 alpha=1/3: B=9 match=True
+brute N=13 alpha=1/4: B=10 match=True
+brute N=14 alpha=1/2: B=8 match=True
+brute N=14 alpha=1/3: B=10 match=True
+brute N=14 alpha=1/4: B=11 match=True
+witnesses: 84 rows OK
+negative control detected: True
+PASS
